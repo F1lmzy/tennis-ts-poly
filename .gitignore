@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Derived data (regenerate with combine_data.py; exceeds GitHub's 100MB file limit)
+data/combined/all_matches_combined.csv
